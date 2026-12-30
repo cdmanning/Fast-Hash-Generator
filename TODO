@@ -1,4 +1,4 @@
-- [ ] Allow for the hashing of files on filesystem
-- [ ] Generate hashes of files after they are downloaded
-- [ ] Allow for hashing of images and files on websites
+- [ ] Add local file hashing from the user's file system
+- [ ] Generate hashes automatically for files after download completes
+- [ ] Allow hashing of images and linked files directly from a webpage DOM
 
